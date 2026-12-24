@@ -1,7 +1,6 @@
 {
   "owner": "Piwqust",
   "site": "https://angleford.co",
-  "telegram": "https://t.me/where_00",
   "projects": [
     {
       "name": "BoltTorrent",
@@ -61,10 +60,9 @@
       "name": "Codex Switcher",
       "repo": "codex-switcher",
       "small": true,
-      "annoyance": "Which account still has limits?",
+      "annoyance": "Which account has limits?",
       "tag": "Windows",
       "line": "Several Codex accounts on one Windows PC, with every account's limits in view.",
-      "stroke": "slash",
       "pen": ["#77758A", "#A7A5B8"]
     },
     {
@@ -72,10 +70,9 @@
       "repo": "orvey-plugin",
       "link": "https://orvey.angleford.co",
       "small": true,
-      "annoyance": "Leaving the chat to make a picture",
+      "annoyance": "Leaving the chat for a picture",
       "tag": "AI chats",
       "line": "Images and concepts right in Claude, ChatGPT, Claude Code and Codex.",
-      "stroke": "wave",
       "pen": ["#3B82F6", "#6BA2FA"]
     },
     {
@@ -85,27 +82,24 @@
       "annoyance": "Notes I can’t draw on",
       "tag": "Web",
       "line": "A notes app in the browser. Write, then draw over your text.",
-      "stroke": "coil",
       "pen": ["#6D68B3", "#A29DE8"]
     },
     {
-      "name": "Pinterest Plus Plus",
+      "name": "Pinterest++",
       "repo": "pinterest-plus-plus",
       "small": true,
-      "annoyance": "Pins that save as tiny pictures",
+      "annoyance": "Pins saved as tiny pictures",
       "tag": "Chrome",
       "line": "Pinterest images and videos in original quality.",
-      "stroke": "back",
       "pen": ["#E60023", "#FF4A63"]
     },
     {
       "name": "earn›line",
       "repo": "earnline",
       "small": true,
-      "annoyance": "Not knowing what I earned this month",
+      "annoyance": "Not knowing what I earned",
       "tag": "iPhone",
       "line": "A local-first income ledger for iPhone.",
-      "stroke": "arc",
       "pen": ["#57606A", "#C3CBD3"]
     },
     {
@@ -115,27 +109,24 @@
       "annoyance": "Folding the wrong hands",
       "tag": "iPhone",
       "line": "A calm trainer for tournament preflop decisions. Educational only.",
-      "stroke": "slash",
       "pen": ["#1F9D6B", "#4AD6A0"]
     },
     {
       "name": "LintSense",
       "repo": "lintsense",
       "small": true,
-      "annoyance": "Figma files with nineteen grays",
+      "annoyance": "Nineteen grays in Figma",
       "tag": "Figma",
       "line": "A Figma plugin that turns a file's colors and type into Variables and Text Styles.",
-      "stroke": "bolt",
       "pen": ["#F24E1E", "#FF7A52"]
     },
     {
       "name": "Lyrics Live",
       "repo": "LyricsLive-releases",
       "small": true,
-      "annoyance": "A song on stage without its words",
+      "annoyance": "A stage without lyrics",
       "tag": "Resolume",
       "line": "Song lyrics on stage for Resolume.",
-      "stroke": "wave",
       "pen": ["#D6409F", "#F08AC8"]
     }
   ]

@@ -1,9 +1,5 @@
 """The icons of the six big tools, redrawn as vectors in a field of 100 x 100."""
 
-TELEGRAM = (
-    '<rect width="100" height="100" rx="22.5" fill="#2AABEE"/><path d="M22 49L78 26L69 77L51 64L42 73L40 57Z" fill="#fff"/>'
-    '<path d="M40 57L70 34L48 61L42 73Z" fill="#2AABEE" opacity=".55"/>')
-
 ICONS = {
     "BoltTorrent": (
         '<rect x="0" y="0" width="100" height="100" rx="22.5" fill="#E4F21A"/><path fill="#0A0A0B" d="M30.016 18.834A1.756 1.756 0 0 1 31.2'
