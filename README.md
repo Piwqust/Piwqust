@@ -3,5 +3,5 @@
 [angleford.co](https://angleford.co)
 
 <!-- shipped:start -->
-<sub>Recently shipped: <a href="https://github.com/Piwqust/BoltTorrent/releases/tag/v2.8.1">BoltTorrent 2.8.1</a>, Dec 24 &nbsp;·&nbsp; <a href="https://github.com/Piwqust/V2pn/releases/tag/v1.10.0">V2pn 1.10.0</a>, Dec 19 &nbsp;·&nbsp; <a href="https://github.com/Piwqust/moonbow/releases/tag/v0.8.0">Moonbow 0.8.0</a>, Dec 19 &nbsp;·&nbsp; <a href="https://github.com/Piwqust/codex-switcher/releases/tag/v1.1.0">Codex Switcher 1.1.0</a>, Nov 21</sub>
+<sub>Recently shipped: <a href="https://github.com/Piwqust/BoltTorrent/releases/tag/v2.8.2">BoltTorrent 2.8.2</a>, Dec 25 &nbsp;·&nbsp; <a href="https://github.com/Piwqust/V2pn/releases/tag/v1.10.0">V2pn 1.10.0</a>, Dec 19 &nbsp;·&nbsp; <a href="https://github.com/Piwqust/moonbow/releases/tag/v0.8.0">Moonbow 0.8.0</a>, Dec 19 &nbsp;·&nbsp; <a href="https://github.com/Piwqust/codex-switcher/releases/tag/v1.1.0">Codex Switcher 1.1.0</a>, Nov 21</sub>
 <!-- shipped:end -->
